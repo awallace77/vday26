@@ -7,7 +7,11 @@ function App() {
   const [yes, setYes] = useState(false);
 
   function onYesClick() {
-    setYes(!yes);
+    setYes(true);
+  }
+
+  function onNoClick() {
+    setYes(false);
   }
 
   return (
@@ -26,7 +30,7 @@ function App() {
           desc="( here's a real depiction of my heart )"
         >
           <img
-            onClick={() => onYesClick()}
+            onClick={() => onNoClick()}
             src="icons/heart.png"
             className="w-20 h-20 hover:cursor-pointer"
           />
