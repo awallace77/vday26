@@ -12,7 +12,7 @@ function App() {
 
   return (
     <div className="p-5 flex flex-col gap-5 justify-center items-center h-screen">
-      {yes ? (
+      {!yes ? (
         <Card title="Will you be my Valentine?" subtitle="" desc="">
           <div className="w-full rounded-2xl flex gap-5 items-center justify-center bg-(--coolor-secondary) px-5 py-10">
             <Button text="Yes" onClick={onYesClick} />
